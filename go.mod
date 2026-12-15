@@ -3,7 +3,7 @@ module mytasks
 go 1.26.10
 
 require (
-	github.com/gin-contrib/sessions v1.1.4
+	github.com/gin-contrib/sessions v1.1.5
 	github.com/gin-gonic/gin v1.12.0
 	github.com/sunshineplan/database/mongodb v1.0.15
 	github.com/sunshineplan/metadata v1.1.2
