@@ -7,14 +7,14 @@
     "check": "svelte-check --tsconfig ./tsconfig.json"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tsconfig/svelte": "^5.0.9",
     "@types/sortablejs": "^1.15.9",
     "dexie": "^4.4.7",
     "jsencrypt": "^3.5.4",
     "sortablejs": "^1.15.7",
     "svelte": "^5.63.0",
-    "svelte-check": "^4.8.1",
+    "svelte-check": "^4.8.2",
     "sweetalert2": "^11.26.28",
     "tslib": "^2.9.1",
     "typescript": "^6.0.3",
