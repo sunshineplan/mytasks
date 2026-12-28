@@ -67,8 +67,7 @@
 <!-- svelte-ignore a11y_click_events_have_key_events -->
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <li
-  class="list-group-item"
-  class:selected={editable}
+  class={['list-group-item', { selected: editable }]}
   onmouseenter={() => (hover = true)}
   onmouseleave={() => (hover = false)}
   onclick={handleClick}
@@ -95,8 +94,7 @@
   <!-- svelte-ignore a11y_no_static_element_interactions -->
   <i
     bind:this={edit}
-    class:icon
-    class:delete={editable}
+    class={{ icon, delete: editable }}
     style:display={icon ? "" : "none"}
     onclick={editable ? del : null}
     >{editable ? "delete" : hover ? "edit" : ""}</i

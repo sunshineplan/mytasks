@@ -34,7 +34,7 @@
 
 <nav class="navbar navbar-light topbar">
   <div class="d-flex" style="height: 100%">
-    <a class="brand" class:user={mytasks.username} href="/">My Tasks</a>
+    <a class={['brand', { user: mytasks.username }]} href="/">My Tasks</a>
   </div>
   {#if mytasks.username}
     <div class="navbar-nav flex-row">

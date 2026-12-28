@@ -75,7 +75,7 @@
     <h3>Setting</h3>
     <hr />
   </header>
-  <div class="form" class:was-validated={validated}>
+  <div class={['form', { 'was-validated': validated }]}>
     <div class="mb-3">
       <label class="form-label" for="password">Current Password</label>
       <!-- svelte-ignore a11y_autofocus -->

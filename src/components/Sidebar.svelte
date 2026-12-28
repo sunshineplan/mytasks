@@ -98,24 +98,36 @@
   </svg>
 </span>
 <nav
-  class="nav flex-column navbar-light sidebar"
-  class:show={showSidebar.status}
+  class={[
+    "nav",
+    "flex-column",
+    "navbar-light",
+    "sidebar",
+    { show: showSidebar.status },
+  ]}
   bind:this={sidebar}
 >
   <div class="list-menu">
     <button
       class="btn btn-primary btn-sm"
       bind:this={addListButton}
-      onclick={addList}>Add List</button
+      onclick={addList}
     >
+      Add List
+    </button>
     <ul class="navbar-nav" id="lists">
       {#each mytasks.lists as l (l.list)}
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
         <li
-          class="nav-link list"
-          class:active={mytasks.list.list === l.list &&
-            mytasks.component === "show"}
+          class={[
+            "nav-link",
+            "list",
+            {
+              active:
+                mytasks.list.list === l.list && mytasks.component === "show",
+            },
+          ]}
           onclick={() => goto(l)}
         >
           {l.list} ({l.incomplete})
