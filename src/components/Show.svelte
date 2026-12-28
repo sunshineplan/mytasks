@@ -154,10 +154,9 @@
     <div style="height: 50px">
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <span
-        class="h3"
+        class={['h3', { editable }]}
         bind:this={listElement}
         id="list"
-        class:editable
         contenteditable={editable}
         oncompositionstart={() => (composition = true)}
         oncompositionend={() => (composition = false)}
@@ -184,8 +183,7 @@
       : "height: calc(100% - 170px)"}
   >
     <li
-      class="list-group-item"
-      class:new-task={showNewTask}
+      class={['list-group-item', { 'new-task': showNewTask }]}
       style:display={showNewTask ? "" : "none"}
     >
       <!-- svelte-ignore a11y_no_static_element_interactions -->

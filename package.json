@@ -7,8 +7,10 @@
     "check": "svelte-check --tsconfig ./tsconfig.json"
   },
   "devDependencies": {
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.12",
     "@types/sortablejs": "^1.15.9",
     "dexie": "^4.4.7",
     "jsencrypt": "^3.5.4",
